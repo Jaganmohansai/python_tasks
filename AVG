@@ -1,0 +1,6 @@
+//avg of three numbers
+let num1=23;
+let num2=33;
+let num3=55;
+let a=(num1+num2+num3)/2;
+console.log(a);

@@ -1,0 +1,5 @@
+let principal = 1000;
+let time = 12;
+let rate = 10;
+let interest = (principal * time * rate) / 100;
+console.log( interest);
